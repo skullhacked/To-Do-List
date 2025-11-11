@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taskora – Organize. Focus. Win.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN SECTION -->
+  <div id="loginPage" class="login-card">
+    <h1>Welcome to <span>Taskora</span></h1>
+    <p>Your journey to focus starts here.</p>
+    <input type="text" id="username" placeholder="👤 Enter your name">
+    <button id="loginBtn">Continue</button>
+  </div>
+
+  <!-- MAIN APP SECTION -->
+  <div id="app" class="app hidden">
+    <header>
+      <div class="top-bar">
+        <h2 id="greetUser">Hey there!</h2>
+        <div class="mode-toggle">
+          <input type="checkbox" id="themeToggle">
+          <label for="themeToggle">🌙</label>
+        </div>
+      </div>
+      <p id="quote">"Productivity is never an accident."</p>
+    </header>
+
+    <main>
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="✍️ Add a new task...">
+        <button id="addTaskBtn">Add</button>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+        <button class="filter" data-filter="starred">⭐ Starred</button>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Made with 💙 by Giriraj Singh</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

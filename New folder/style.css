@@ -1,0 +1,196 @@
+:root {
+  --bg-light: #f0f4f8;
+  --bg-dark: #0e0e10;
+  --accent: #6c63ff;
+  --text-light: #1f1f1f;
+  --text-dark: #f5f5f5;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  color: var(--text-light);
+  transition: 0.3s ease;
+}
+
+/* LOGIN PAGE */
+.login-card {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 3rem;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-card h1 {
+  font-size: 2em;
+}
+
+.login-card span {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.login-card input {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
+
+.login-card button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: var(--accent);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.login-card button:hover { background: #4f47d8; }
+
+/* APP UI */
+.hidden { display: none; }
+
+.app {
+  width: 90%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+header h2 {
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.mode-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.task-input button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.filters .filter {
+  background: transparent;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 8px 15px;
+  color: var(--accent);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filters .filter.active, .filters .filter:hover {
+  background: var(--accent);
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(255,255,255,0.2);
+  margin-bottom: 10px;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(10px);
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+li button {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #d6d6d6;
+  border-radius: 5px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+#progress {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  border-radius: 5px;
+  transition: width 0.5s;
+}
+
+/* DARK MODE */
+body.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+body.dark .app, body.dark .login-card {
+  background: rgba(0, 0, 0, 0.4);
+}
+body.dark .filters .filter {
+  border-color: var(--text-dark);
+  color: var(--text-dark);
+}
